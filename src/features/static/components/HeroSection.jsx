@@ -59,7 +59,7 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Feature Collections Section */}
-    <section className="w-full py-8 sm:py-10 px-10 sm:px-[60px] md:px-6 min-h-[300px] bg-primary-light-pink ">
+    <section className="w-full py-8 sm:py-10 px-10 sm:px-[60px] md:px-6 min-h-[300px] bg-accent-yellow ">
       <div className="mx-auto md:px-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {/* === Card 1 === */}
         <div className="bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
@@ -71,10 +71,10 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-[#FFE2E2] text-center sm:text-left">
-            <p className="font-semibold text-gray-800 text-base sm:text-lg">
+            <p className="font-semibold text-text-main text-base sm:text-lg">
               New arts here
             </p>
-            <p className="text-xs text-gray-400 mt-1">Creative Architecture</p>
+            <p className="text-xs text-text-main mt-1">Creative Architecture</p>
           </div>
         </div>
 
@@ -88,10 +88,10 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-[#FFE2E2] text-center sm:text-left">
-            <p className="font-semibold text-gray-800 text-base sm:text-lg">
+            <p className="font-semibold text-text-main text-base sm:text-lg">
               New arts here
             </p>
-            <p className="text-xs text-gray-400 mt-1">Modern Concepts</p>
+            <p className="text-xs text-text-main mt-1">Modern Concepts</p>
           </div>
         </div>
 
@@ -105,10 +105,10 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-[#FFE2E2] text-center sm:text-left">
-            <p className="font-semibold text-gray-800 text-base sm:text-lg">
+            <p className="font-semibold text-text-main text-base sm:text-lg">
               New arts here
             </p>
-            <p className="text-xs text-gray-400 mt-1">Studio Portfolio</p>
+            <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
           </div>
         </div>
         {/* === Card 4 === */}
@@ -121,16 +121,16 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-[#FFE2E2] text-center sm:text-left">
-            <p className="font-semibold text-gray-800 text-base sm:text-lg">
+            <p className="font-semibold text-text-main text-base sm:text-lg">
               New arts here
             </p>
-            <p className="text-xs text-gray-400 mt-1">Studio Portfolio</p>
+            <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
           </div>
         </div>
       </div>
     </section>
     {/* Icons & Inspired Section */}
-    <section className="w-full mx-auto px-4 sm:px-[60px] py-3 pb-1 md:py-10 min-h-[300px] bg-[#FFE2E2] font-poppins">
+    <section className="w-full mx-auto px-4 sm:px-[60px] py-3 pb-1 md:py-10 min-h-[300px] bg-primary-pink font-poppins">
       {/* container */}
       <div className="flex flex-col lg:flex-row items-center justify-between gap-8 w-full">
         {/* Left Side Title */}
@@ -194,7 +194,7 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Experience Stats Section */}
-    <section className="px-4 py-6 sm:py-10 bg-[#FFDDDD]">
+    <section className="px-4 py-6 sm:py-10 bg-accent-yellow">
       <div className="flex flex-wrap gap-4 sm:gap-12 md:gap-20 justify-center items-center text-center text-[15px] sm:text-sm md:text-xl font-poppins text-[#6F756B]">
         <p className="text-[#E36A6A] font-semibold">10+ Completed Projects</p>
         <p className="text-[#E36A6A] font-semibold">5 Years Experience 2026</p>

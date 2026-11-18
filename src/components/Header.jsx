@@ -4,14 +4,14 @@ import { BiMenu } from "react-icons/bi";
 
 const Header = () => {
   return (
-    <header className="font-poppins sticky top-0 z-50 bg-[#FFCED8] w-full   px-[30px] lg:px-[60px] ">
+    <header className="font-poppins sticky top-0 z-50 bg-primary-pink w-full px-[30px] lg:px-[60px] ">
       {/* relative div */}
       <div className="mx-auto w-full relative">
         {/* nav bar */}
         <nav className="flex items-center justify-between w-full py-4 relative">
           {/* Logo Section */}
           <div>
-            <a className="font-poppins font-extrabold text-[#D45060] text-xl md:text-2xl tracking-tighter cursor-pointer hover:opacity-80 transition-opacity">
+            <a className="font-poppins font-extrabold text-text-main text-xl md:text-2xl tracking-tighter cursor-pointer hover:opacity-80 transition-opacity">
               HAYKO DESIGNS
             </a>
           </div>
@@ -36,7 +36,7 @@ const Header = () => {
               <li>
                 <Link
                   href="/"
-                  className="text-[#E36A6A] font-JetBrains Mono font-bold tracking-tight hover:text-[gray-500] transition-all duration-300 text-xl"
+                  className="text-text-main font-JetBrains Mono font-bold tracking-tight hover:text-[gray-500] transition-all duration-300 text-xl"
                 >
                   Home
                 </Link>
@@ -44,7 +44,7 @@ const Header = () => {
               <li>
                 <Link
                   href="/Projects"
-                  className="text-[#E36A6A] text-lg font-JetBrains Mono border-l border-gray-400 pl-3 hover:text-gray-500 transition-all"
+                  className="text-text-main text-lg font-JetBrains Mono border-l border-gray-400 pl-3 hover:text-gray-500 transition-all"
                 >
                   Projects
                 </Link>
@@ -52,7 +52,7 @@ const Header = () => {
               <li>
                 <Link
                   href="/services"
-                  className="text-[#E36A6A] text-lg font-JetBrains Mono hover:text-gray-500 transition-all"
+                  className="text-text-main text-lg font-JetBrains Mono hover:text-gray-500 transition-all"
                 >
                   Services
                 </Link>
@@ -60,7 +60,7 @@ const Header = () => {
               <li>
                 <Link
                   href="/about"
-                  className="text-[#E36A6A] text-lg font-JetBrains Mono hover:text-gray-500 transition-all"
+                  className="text-text-main text-lg font-JetBrains Mono hover:text-gray-500 transition-all"
                 >
                   About
                 </Link>
@@ -69,7 +69,7 @@ const Header = () => {
           </div>
           {/* Desktop Contact Button */}
           <div className="hidden md:block">
-            <button className="bg-[#D45060] text-[#FFCED8] font-bold px-7 py-3 border border-transparent transition-all duration-300 hover:bg-[#FFCED8] hover:text-gray-900 hover:border-[#D45060] hover:scale-105 active:scale-95 focus:outline-none rounded-sm">
+            <button className="bg-[#b84a5b] text-text-on-rosefont-bold px-7 py-3 border border-transparent transition-all duration-300 hover:bg-btn-primary-hover hover:text-gray-900 hover:border-[#D45060] hover:scale-105 active:scale-95 focus:outline-none rounded-sm">
               Contact
             </button>
           </div>

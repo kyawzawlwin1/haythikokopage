@@ -6,7 +6,7 @@ import { FaFacebookF } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="flex justify-center h-[30vh] px-[30px] bg-[#FFCED8] not-last-of-type:w-full py-12 backdrop-blur-2xl">
+    <footer className="flex justify-center h-[30vh] px-[30px] bg-primary-pink not-last-of-type:w-full py-12 backdrop-blur-2xl">
       <div className=" text-gray-700 max-w-8xl w-full mx-auto px-[4%] flex flex-col md:flex-row justify-between items-center gap-8">
         {/* Brand Name with Metallic Gradient Text */}
         <div className="font-poppins">

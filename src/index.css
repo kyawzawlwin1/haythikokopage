@@ -2,14 +2,25 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-light-pink: #f5d2d2;
-  --color-secondary-light-yello: #f8f7ba;
-  --color-light-green: #bde3c3;
-  --color-light-blue: #a3ccda;
-  --color-soft-coffee: #f3e8df;
-  --color-soft-pink: #e8d1c5;
-  --color-new-form1 : #51959E;
-  --color-new-form2: #558C9E
+  --color-primary-pink: #f5d2d2;
+  --color-secondary-pink: #e8d1c5;
+
+  --color-accent-yellow: #f8f7ba;
+  --color-accent-green: #bde3c3;
+  --color-accent-blue: #a3ccda;
+
+  --color-bg-nav: #f7d9d9; /* Soft blush navbar */
+  --color-bg-hero: #fbf8f3; /* Warm alabaster */
+  --color-bg-section-rose: #f39a9d; /* Dusty coral-rose */
+
+  --color-text-primary: #2b191d; /* Deep wine-charcoal */
+  --color-text-secondary: #5e3a42; /* Muted plum-rose */
+  --color-text-on-rose: #241014; /* Ultra-dark espresso-berry */
+  --color-text-inverse: #fbf8f3; /* Warm cream text */
+
+  --color-btn-primary: #b84a5b; /* Deep rose-crimson */
+  --color-btn-primary-hover: #963645; /* Darker berry for hover  */
+  --color-btn-on-rose: #2b191d; /* Dark wine button */
 
   --font-monstrous: "Montserrat", sans-serif;
   --font-poppins: "Poppins", sans-serif;
