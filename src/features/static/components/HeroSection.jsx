@@ -59,7 +59,7 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Feature Collections Section */}
-    <section className="w-full py-8 sm:py-10 px-10 sm:px-[60px] md:px-6 min-h-[300px] bg-accent-yellow ">
+    <section className="w-full py-8 sm:py-10 px-10 sm:px-[60px] md:px-6 min-h-[300px] bg-filler-pink ">
       <div className="mx-auto md:px-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {/* === Card 1 === */}
         <div className="bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">

@@ -24,7 +24,7 @@ const Header = () => {
             className="cursor-pointer md:hidden select-none z-50 text-3xl"
             htmlFor="navbar-open"
           >
-            <BiMenu className="text-gray-900" />
+            <BiMenu className="text-btn-primary" />
           </label>
 
           {/* =========================================================================
@@ -69,7 +69,7 @@ const Header = () => {
           </div>
           {/* Desktop Contact Button */}
           <div className="hidden md:block">
-            <button className="bg-[#b84a5b] text-text-on-rosefont-bold px-7 py-3 border border-transparent transition-all duration-300 hover:bg-btn-primary-hover hover:text-gray-900 hover:border-[#D45060] hover:scale-105 active:scale-95 focus:outline-none rounded-sm">
+            <button className="bg-[#b84a5b] font-bold px-7 py-3 border border-transparent transition-all duration-300 hover:bg-btn-primary-hover hover:text-gray-900 hover:border-[#D45060] hover:scale-105 active:scale-95 focus:outline-none rounded-sm">
               Contact
             </button>
           </div>
@@ -103,7 +103,7 @@ const Header = () => {
             >
               About
             </Link>
-            <button className="self-start px-6 py-2.5 bg-gray-900 text-white text-center font-bold tracking-wide uppercase text-sm rounded-sm hover:bg-[#FFFBF1] hover:text-gray-900 transition-colors">
+            <button className="self-start px-6 py-2.5 bg-btn-primary text-white text-center font-bold tracking-wide uppercase text-sm rounded-sm hover:bg-[#FFFBF1] hover:text-gray-900 transition-colors">
               Contact
             </button>
           </div>
