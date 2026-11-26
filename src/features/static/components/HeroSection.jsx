@@ -142,7 +142,7 @@ const HeroSection = () => (
             passionate
           </p>
           <Link href="/about">
-            <button className="font-sans bg-[#E36A6A] text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
+            <button className="font-sans bg-btn-primary text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
               Contact Me
             </button>
           </Link>

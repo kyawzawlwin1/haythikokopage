@@ -12,7 +12,8 @@ const Header = () => {
           {/* Logo Section */}
           <div>
             <a className="font-poppins font-extrabold text-text-main text-xl md:text-2xl tracking-tighter cursor-pointer hover:opacity-80 transition-opacity">
-              HAYKO DESIGNS
+              <span className="text-[#930031]"> HAYKO </span>{" "}
+              <span>DESIGNS</span>
             </a>
           </div>
 
