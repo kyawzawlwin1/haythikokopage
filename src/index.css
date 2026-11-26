@@ -1,20 +1,21 @@
-@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --color-primary-pink: #f5d2d2;
-  --color-secondary-pink: #e8d1c5;
+  --color-primary-pinkmist: #eda4bd;
+  --color-secondary-rosewood: #c2095a;
+  --color-filler-pink: #ff6082;
 
-  --color-accent-yellow: #f8f7ba;
-  --color-accent-green: #bde3c3;
-  --color-accent-blue: #a3ccda;
+  --color-accent-yellow: #ffd166;
+  --color-icy-blue: #a9def9;
+  --color-gummetal: #393e41;
 
   --color-bg-nav: #f7d9d9; /* Soft blush navbar */
   --color-bg-hero: #fbf8f3; /* Warm alabaster */
   --color-bg-section-rose: #f39a9d; /* Dusty coral-rose */
 
-  --color-text-primary: #2b191d; /* Deep wine-charcoal */
-  --color-text-secondary: #5e3a42; /* Muted plum-rose */
+  --color-text-primary: #c2095a; /* Deep wine-charcoal */
+  --color-text-secondary: #393e41; /* Muted plum-rose */
   --color-text-on-rose: #241014; /* Ultra-dark espresso-berry */
   --color-text-inverse: #fbf8f3; /* Warm cream text */
 
@@ -32,7 +33,7 @@
 }
 
 body {
-  font-family: "JetBrains Mono", "Poppins", "Monstrous";
+  font-family: "Roboto", "Poppins";
   background-color: var(--color-primary-bg);
 }
 
