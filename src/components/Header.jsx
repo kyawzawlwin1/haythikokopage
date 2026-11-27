@@ -12,7 +12,7 @@ const Header = () => {
           {/* Logo Section */}
           <div>
             <a className="flex gap-3 font-Poppins font-extrabold text-xl md:text-2xl tracking-tighter cursor-pointer hover:opacity-80 transition-opacity">
-              <h1 className="text-secondary-rosewood">HAYKO</h1>{" "}
+              <h1 className="text-secondary-rose">HAYKO</h1>{" "}
               <h1 className="text-gummetal">DESIGNS</h1>
             </a>
           </div>
@@ -70,7 +70,7 @@ const Header = () => {
           </div>
           {/* Desktop Contact Button */}
           <div className="hidden md:block">
-            <button className="bg-secondary-rosewood font-Poppins font-bold px-7 py-3 border border-transparent transition-all duration-300 hover:bg-btn-primary-hover hover:text-gray-900 hover:border-[#D45060] hover:scale-105 active:scale-95 focus:outline-none rounded-sm">
+            <button className="bg-secondary-rose font-Poppins font-bold px-7 py-3 border border-transparent transition-all duration-300 hover:bg-btn-primary-hover hover:text-gray-900 hover:border-[#D45060] hover:scale-105 active:scale-95 focus:outline-none rounded-sm">
               Contact
             </button>
           </div>
@@ -79,32 +79,32 @@ const Header = () => {
               📱 MOBILE DROPDOWN MENU
               ========================================================================= */}
           {/* 🌟 CHANGED LINE: mobile nav bar */}
-          <div className="w-full h-[100vh] pt-4 px-[7%] fixed top-0 right-0 bg-[#FFCED8] hidden peer-checked:flex flex-col gap-3 border-b border-gray-300 md:hidden z-40 transform -translate-x-full peer-checked:translate-x-0 transition-transform duration-300 ease-in-out">
+          <div className="w-full h-[100vh] pt-4 px-[7%] fixed top-0 right-0 bg-primary-pinkmist hidden peer-checked:flex flex-col gap-3 border-b border-gray-300 md:hidden z-40 transform -translate-x-full peer-checked:translate-x-0 transition-transform duration-300 ease-in-out">
             <Link
               href="/"
-              className="text-[#E36A6A] font-bold text-xl hover:opacity-60"
+              className="text-gummetal font-bold text-xl hover:opacity-60"
             >
               Home
             </Link>
             <Link
               href="/Projects"
-              className="text-gray-800 font-bold text-xl hover:opacity-60"
+              className="text-gummetal font-bold text-xl hover:opacity-60"
             >
               Projects
             </Link>
             <Link
               href="/services"
-              className="text-gray-800 font-bold text-xl hover:opacity-60"
+              className="text-gummetal font-bold text-xl hover:opacity-60"
             >
               Services
             </Link>
             <Link
               href="/about"
-              className="text-gray-800 font-bold text-xl hover:opacity-60"
+              className="text-gummetal font-bold text-xl hover:opacity-60"
             >
               About
             </Link>
-            <button className="self-start px-6 py-2.5 bg-btn-primary text-white text-center font-bold tracking-wide uppercase text-sm rounded-sm hover:bg-[#FFFBF1] hover:text-gray-900 transition-colors">
+            <button className="self-start px-6 py-2.5 bg-secondary-rose text-center font-bold tracking-wide uppercase text-sm rounded-sm hover:bg-[#FFFBF1] hover:text-gray-900 transition-colors">
               Contact
             </button>
           </div>

@@ -18,7 +18,7 @@ const HeroSection = () => (
         {/* <div className=""></div> */}
 
         {/* Hero Text */}
-        <p className="text-[#E36A6A]/70 text-center font-Roboto text-base text-[30px] md:text-4xl max-w-3xl leading-snug">
+        <p className="pl-[100px] text-secondary-rose/30 text-center font-Roboto text-base text-[30px] md:text-4xl max-w-3xl leading-snug">
           I am an architect passionate about creating bold, intense, and modern
           designs that leave a lasting impression.
         </p>
@@ -35,13 +35,13 @@ const HeroSection = () => (
         <p className="text-[34px] lg:text-[30px] font-bold text-center text-[#E36A6A]">
           to
         </p>
-        <h3 className="text-[40px] lg:text-[45px] font-bold text-[#E36A6A]">
+        <h3 className="text-[40px] lg:text-[45px] font-bold text-secondary-rose">
           HaykoDesigns
         </h3>
       </div>
       {/* container for para and some texts */}
       <div className="space-y-6 sm:space-y-8 flex flex-col justify-center items-center w-full max-w-4xl  py-6 px-4 sm:px-6 text-center">
-        <p className="font-Roboto text-sm sm:text-base md:text-xl text-secondary-rosewood leading-relaxed tracking-wide">
+        <p className="font-Roboto text-sm sm:text-base md:text-xl text-secondary-rose leading-relaxed tracking-wide">
           My work blends creativity, structure, and innovation to transform
           spaces into powerful visual experiences. Every project is designed
           with precision, emotion, and a unique architectural identity that
@@ -59,7 +59,7 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Feature Collections Section */}
-    <section className="w-full py-8 sm:py-10 px-10 sm:px-[60px] md:px-6 min-h-[300px] bg-accent-yellow ">
+    <section className="w-full py-8 sm:py-10 px-10 sm:px-[60px] md:px-6 min-h-[300px] bg-accent-yellow/60 ">
       <div className="mx-auto md:px-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {/* === Card 1 === */}
         <div className="bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
@@ -71,7 +71,7 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-            <p className="font-semibold text-text-main text-base sm:text-lg">
+            <p className="font-semibold text-gummetal text-base sm:text-lg">
               New arts here
             </p>
             <p className="text-xs text-text-main mt-1">Creative Architecture</p>
@@ -88,7 +88,7 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-            <p className="font-semibold text-text-main text-base sm:text-lg">
+            <p className="font-semibold text-gummetal text-base sm:text-lg">
               New arts here
             </p>
             <p className="text-xs text-text-main mt-1">Modern Concepts</p>
@@ -105,7 +105,7 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-            <p className="font-semibold text-text-main text-base sm:text-lg">
+            <p className="font-semibold text-gummetal text-base sm:text-lg">
               New arts here
             </p>
             <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
@@ -121,7 +121,7 @@ const HeroSection = () => (
             />
           </div>
           <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-            <p className="font-semibold text-text-main text-base sm:text-lg">
+            <p className="font-semibold text-gummetal text-base sm:text-lg">
               New arts here
             </p>
             <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
@@ -135,18 +135,14 @@ const HeroSection = () => (
       <div className="flex flex-col lg:flex-row items-center justify-between gap-8 w-full">
         {/* Left Side Title */}
         <div className="flex flex-col lg:text-left justify-center items-center gap-3 lg:pl-10 text-center ">
-          <h2 className="mb-1 text-xl sm:text-2xl md:text-3xl  text-gray-700  font-sans  font-bold text-center">
+          <h2 className="mb-1 text-lg sm:text-xl md:text-2xl  text-gummetal font-Poppins font-bold text-center">
             Inspired from reality
           </h2>
           <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
             passionate
           </p>
           <Link href="/about">
-<<<<<<< HEAD
-            <button className="font-sans bg-btn-primary text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
-=======
-            <button className="font-sans bg-secondary-rosewood text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
->>>>>>> 131d27b572b6aefadd935f61e880cc91f0fb459f
+            <button className="font-sans bg-secondary-rose text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
               Contact Me
             </button>
           </Link>
@@ -155,10 +151,10 @@ const HeroSection = () => (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gummetal/30 w-full">
           {/* container 1 */}
           <div className="flex flex-col items-center text-center px-3 py-8 sm:py-1">
-            <h3 className="text-base sm:text-lg font-bold mb-2 text-gray-700">
+            <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Thoughtful design
             </h3>
-            <p className="text-xs sm:text-sm leading-relaxed text-[#6F756B]">
+            <p className="text-xs sm:text-sm leading-relaxed text-gummetal">
               I blend creativity and functionality to craft spaces tailored to
               your vision.
             </p>
@@ -166,20 +162,20 @@ const HeroSection = () => (
 
           {/* container 2 */}
           <div className="flex flex-col items-center  text-center px-3 py-8 sm:py-1 ">
-            <h3 className="text-base sm:text-lg font-bold mb-2 text-gray-700">
+            <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Smart Planning
             </h3>
-            <p className="text-xs sm:text-sm leading-relaxed text-[#6F756B]">
+            <p className="text-xs sm:text-sm leading-relaxed text-gummetal">
               Every detail is carefully planned for efficiency and purpose.
             </p>
           </div>
 
           {/* container 3 */}
           <div className="flex flex-col items-center  text-center  px-3 py-8 sm:py-1 ">
-            <h3 className="text-base sm:text-lg font-bold mb-2 text-gray-700">
+            <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Timeless Spaces
             </h3>
-            <p className="text-xs sm:text-sm leading-relaxed text-[#6F756B]">
+            <p className="text-xs sm:text-sm leading-relaxed text-gummetal">
               My designs are built to inspire today and remain relevant for
               generations.
             </p>
@@ -187,10 +183,10 @@ const HeroSection = () => (
 
           {/* container 4 */}
           <div className="flex flex-col items-center text-center  px-3 py-8 sm:py-1">
-            <h3 className="text-base sm:text-lg font-bold mb-2 text-gray-700">
+            <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Direct Partnership
             </h3>
-            <p className="text-xs sm:text-sm leading-relaxed text-[#6F756B]">
+            <p className="text-xs sm:text-sm leading-relaxed text-gummetal">
               You work directly with me for dedicated, one-on-one attention.
             </p>
           </div>
@@ -198,11 +194,15 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Experience Stats Section */}
-    <section className="px-4 py-6 sm:py-10 bg-accent-yellow">
+    <section className="px-4 py-6 sm:py-10 bg-accent-yellow/60">
       <div className="flex flex-wrap gap-4 sm:gap-12 md:gap-20 justify-center items-center text-center text-[15px] sm:text-sm md:text-xl font-poppins text-[#6F756B]">
-        <p className="text-secondary-rosewood font-semibold">10+ Completed Projects</p>
-        <p className="text-secondary-rosewood font-semibold">5 Years Experience 2026</p>
-        <p className="text-secondary-rosewood font-semibold">Founded Studio</p>
+        <p className="text-secondary-rose font-semibold">
+          10+ Completed Projects
+        </p>
+        <p className="text-secondary-rose font-semibold">
+          5 Years Experience 2026
+        </p>
+        <p className="text-secondary-rose font-semibold">Founded Studio</p>
       </div>
     </section>
     {/* Paragraph & Contact Button Section */}
