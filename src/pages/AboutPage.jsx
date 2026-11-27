@@ -15,7 +15,7 @@ const AboutPage = () => {
           </div>
 
           <div className="w-full md:w-1/2 flex flex-col gap-4 text-gray-900">
-            <h2 className="text-3xl font-bold text-[#E36A6A]">About Me</h2>
+            <h2 className="text-3xl font-bold text-secondary-rose">About Me</h2>
             <p className="leading-relaxed">
               Lorem ipsum dolor sit amet consectetur adipisicing elit.
               Voluptatum numquam repellat aperiam eum incidunt nemo ab odit
@@ -26,7 +26,7 @@ const AboutPage = () => {
         </div>
 
         {/* 2. CONTACT FORM SECOND (Cleanly stacked inputs) */}
-        <div className="w-full max-w-lg mx-auto bg-white/60 p-6 sm:p-8 rounded-2xl shadow-sm">
+        <div className="w-full max-w-lg mx-auto bg-primary-pinkmist p-6 sm:p-8 rounded-2xl shadow-sm">
           <h3 className="text-2xl font-semibold text-gray-900 mb-4">
             Get in Touch
           </h3>
@@ -34,16 +34,16 @@ const AboutPage = () => {
             <input
               type="text"
               placeholder="Your Name"
-              className="w-full bg-gray-900 text-white placeholder-gray-400 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#E36A6A]"
+              className="w-full bg-gummetal text-white placeholder-gray-400 px-4 py-3 rounded-sm focus:outline-none focus:ring-2 focus:ring-[#E36A6A]"
             />
             <input
               type="email"
               placeholder="Your Email"
-              className="w-full bg-gray-900 text-white placeholder-gray-400 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#E36A6A]"
+              className="w-full bg-gummetal text-white placeholder-gray-400 px-4 py-3 rounded-sm focus:outline-none focus:ring-2 focus:ring-[#E36A6A]"
             />
             <button
               type="submit"
-              className="bg-[#E36A6A] hover:bg-[#d15858] text-white font-medium rounded-lg px-6 py-3 mt-2 transition-colors self-start"
+              className="bg-secondary-rose hover:bg-[#d15858] text-white font-medium rounded-sm px-6 py-3 mt-2 transition-colors self-start"
             >
               Contact
             </button>

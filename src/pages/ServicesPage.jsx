@@ -2,14 +2,14 @@ import React from "react";
 
 const ServicesPage = () => {
   return (
-    <div className="min-h-screen pt-28 px-6 sm:px-12 lg:px-20 bg-[#FFFBF1] font-serif">
+    <div className="min-h-screen pt-28 px-6 sm:px-12 lg:px-20 bg-gummetal font-serif">
   <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
     
     {/* Left & Center: Services Grid (Takes 2 columns on large screens) */}
     <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
       
       {/* Service 1 */}
-      <div className="bg-white p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
+      <div className="bg-primary-pinkmist p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
         <div>
           <h2 className="text-xl font-bold text-gray-900 mb-3">Architectural Design</h2>
           <p className="text-sm text-gray-600 leading-relaxed">
@@ -19,7 +19,7 @@ const ServicesPage = () => {
       </div>
 
       {/* Service 2 */}
-      <div className="bg-white p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
+      <div className="bg-primary-pinkmist p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
         <div>
           <h2 className="text-xl font-bold text-gray-900 mb-3">Interior Design & Space Planning</h2>
           <p className="text-sm text-gray-600 leading-relaxed">
@@ -29,7 +29,7 @@ const ServicesPage = () => {
       </div>
 
       {/* Service 3 */}
-      <div className="bg-white p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
+      <div className="bg-primary-pinkmist p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
         <div>
           <h2 className="text-xl font-bold text-gray-900 mb-3">3D Visualization & Rendering</h2>
           <p className="text-sm text-gray-600 leading-relaxed">
@@ -39,7 +39,7 @@ const ServicesPage = () => {
       </div>
 
       {/* Service 4 */}
-      <div className="bg-white p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
+      <div className="bg-primary-pinkmist p-6 rounded-xl shadow-sm border border-[#F3EFE6] flex flex-col justify-between">
         <div>
           <h2 className="text-xl font-bold text-gray-900 mb-3">Urban Planning & Landscape</h2>
           <p className="text-sm text-gray-600 leading-relaxed">

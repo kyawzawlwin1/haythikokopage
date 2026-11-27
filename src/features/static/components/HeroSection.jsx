@@ -130,12 +130,12 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Icons & Inspired Section */}
-    <section className="w-full mx-auto px-4 sm:px-[60px] py-3 pb-1 md:py-10 min-h-[300px] bg-primary-pinkmist font-poppins">
+    <section className="w-full mx-auto px-4 sm:px-[60px] pt-10 sm:py-3 pb-1  md:py-10 min-h-[300px] bg-primary-pinkmist font-poppins">
       {/* container */}
       <div className="flex flex-col lg:flex-row items-center justify-between gap-8 w-full">
         {/* Left Side Title */}
         <div className="flex flex-col lg:text-left justify-center items-center gap-3 lg:pl-10 text-center ">
-          <h2 className="mb-1 text-lg sm:text-xl md:text-2xl  text-gummetal font-Poppins font-bold text-center">
+          <h2 className="mb-1 text-xl sm:text-xl md:text-2xl  text-gummetal font-Poppins font-bold text-center">
             Inspired from reality
           </h2>
           <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
@@ -150,7 +150,7 @@ const HeroSection = () => (
         {/* Right Side Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gummetal/30 w-full">
           {/* container 1 */}
-          <div className="flex flex-col items-center text-center px-3 py-8 sm:py-1">
+          <div className="flex flex-col items-center text-center px-20 sm:px-3 py-8 sm:py-1">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Thoughtful design
             </h3>
@@ -161,7 +161,7 @@ const HeroSection = () => (
           </div>
 
           {/* container 2 */}
-          <div className="flex flex-col items-center  text-center px-3 py-8 sm:py-1 ">
+          <div className="flex flex-col items-center  text-center px-20 sm:px-3 py-8 sm:py-1 ">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Smart Planning
             </h3>
@@ -171,7 +171,7 @@ const HeroSection = () => (
           </div>
 
           {/* container 3 */}
-          <div className="flex flex-col items-center  text-center  px-3 py-8 sm:py-1 ">
+          <div className="flex flex-col items-center  text-center  px-20 sm:px-3 py-8 sm:py-1 ">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Timeless Spaces
             </h3>
@@ -182,7 +182,7 @@ const HeroSection = () => (
           </div>
 
           {/* container 4 */}
-          <div className="flex flex-col items-center text-center  px-3 py-8 sm:py-1">
+          <div className="flex flex-col items-center text-center  px-20 sm:px-3 py-8 sm:py-1">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Direct Partnership
             </h3>
