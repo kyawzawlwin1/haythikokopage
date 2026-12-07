@@ -2,7 +2,7 @@ import React from "react";
 
 const ServicesPage = () => {
   return (
-    <div className="min-h-screen pt-28 px-6 sm:px-12 lg:px-20 bg-gummetal font-serif">
+    <div className="min-h-screen pt-28 px-6 sm:px-12 lg:px-20 bg-gummetalgit a font-serif">
   <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
     
     {/* Left & Center: Services Grid (Takes 2 columns on large screens) */}

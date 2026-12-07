@@ -25,18 +25,18 @@ const HeroSection = () => (
       </div>
     </section>
     {/* #explanation */}
-    <section className="flex flex-col sm:flex-row justify-around items-center min-h-[300px] bg-primary-pinkmist px-[60px] sm:py-12 px-[60px]  ">
+    <section className="flex flex-col sm:flex-row justify-around items-center min-h-[300px] bg-primary-pinkmist px-[30px] sm:py-12 lg:px-[60px]  ">
       {/* container for logo  */}
-      <div className="flex flex-col justify-center items-center lg:self-start  px-10 lg:px-1 font-Poppins">
+      <div className="flex flex-col justify-center items-center lg:self-start  px-10 lg:px-1 ">
         {/* welcome     */}
-        <h1 className="text-[54px] lg:text-[45px] font-bold text-center pt-[30px] text-[#E36A6A]">
-          Welcome
+        <h1 className="text-[54px] lg:text-[45px] font-Poppins font-extrabold text-center pt-[30px] text-[#E36A6A]">
+          WELCOME
         </h1>
-        <p className="text-[34px] lg:text-[30px] font-bold text-center text-[#E36A6A]">
+        <p className="text-[34px] lg:text-[30px] font-Poppins font-extrabold text-center text-[#E36A6A]">
           to
         </p>
-        <h3 className="text-[40px] lg:text-[45px] font-bold text-secondary-rose">
-          HaykoDesigns
+        <h3 className="text-[40px] lg:text-[45px] font-Poppins font-extrabold text-secondary-rose">
+          HAYKO DESIGNS
         </h3>
       </div>
       {/* container for para and some texts */}
@@ -59,11 +59,31 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Feature Collections Section */}
-    <section className="w-full py-8 sm:py-10 px-10 sm:px-[60px] md:px-6 min-h-[300px] bg-accent-yellow/60 ">
-      <div className="mx-auto md:px-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <section className="min-h-[340px] px-[30px] lg:px-[60px] py-15 lg:py-10 bg-accent-yellow/60 ">
+      <div className="flex gap-6 justify-center items-center mx-auto w-full">
+        {/* inspired quote part */}
+        <div className="flex flex-col items-start gap-3 w-full">
+          <h1 className="mb-1 text-xl sm:text-xl md:text-4xl  text-gummetal font-Poppins font-bold text-left">
+            Inspired
+          </h1>
+          <h1 className="mb-1 text-xl sm:text-xl md:text-4xl  text-gummetal font-Poppins font-bold text-left">
+            from
+          </h1>
+          <h1 className="mb-1 text-xl sm:text-xl md:text-4xl  text-gummetal font-Poppins font-bold text-center">
+            reality
+          </h1>
+          <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
+            passionate
+          </p>
+          <Link href="/about">
+            <button className="font-sans bg-secondary-rose text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
+              Contact Me
+            </button>
+          </Link>
+        </div>
         {/* === Card 1 === */}
-        <div className="bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-          <div className="w-full h-40 bg-gray-100 overflow-hidden">
+        <div className="max-w-[360px] w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+          <div className=" w-full bg-gray-100 overflow-hidden">
             <img
               src={Image1}
               alt="Architecture Art 1"
@@ -79,8 +99,8 @@ const HeroSection = () => (
         </div>
 
         {/* === Card 2 === */}
-        <div className="bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-          <div className="w-full h-40  bg-gray-100 overflow-hidden">
+        <div className="max-w-[360px] w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+          <div className="w-full   bg-gray-100 overflow-hidden">
             <img
               src={Image10}
               alt="Architecture Art 2"
@@ -96,8 +116,8 @@ const HeroSection = () => (
         </div>
 
         {/* === Card 3 === */}
-        <div className="bg-white rounded-sm overflow-hidden  transition-transform duration-300 hover:-translate-y-1">
-          <div className="w-full h-40  bg-gray-100 overflow-hidden">
+        <div className="max-w-[360px] w-full bg-white rounded-sm overflow-hidden  transition-transform duration-300 hover:-translate-y-1">
+          <div className="w-full   bg-gray-100 overflow-hidden">
             <img
               src={Image8}
               alt="Architecture Art 3"
@@ -112,8 +132,8 @@ const HeroSection = () => (
           </div>
         </div>
         {/* === Card 4 === */}
-        <div className="bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-          <div className="w-full h-40  bg-gray-100 overflow-hidden">
+        <div className=" max-w-[360px] w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+          <div className="w-full  bg-gray-100 overflow-hidden">
             <img
               src={Image15}
               alt="Architecture Art 4"
@@ -134,19 +154,7 @@ const HeroSection = () => (
       {/* container */}
       <div className="flex flex-col lg:flex-row items-center justify-between gap-8 w-full">
         {/* Left Side Title */}
-        <div className="flex flex-col lg:text-left justify-center items-center gap-3 lg:pl-10 text-center ">
-          <h2 className="mb-1 text-xl sm:text-xl md:text-2xl  text-gummetal font-Poppins font-bold text-center">
-            Inspired from reality
-          </h2>
-          <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
-            passionate
-          </p>
-          <Link href="/about">
-            <button className="font-sans bg-secondary-rose text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
-              Contact Me
-            </button>
-          </Link>
-        </div>
+
         {/* Right Side Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gummetal/30 w-full">
           {/* container 1 */}
