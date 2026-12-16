@@ -2,11 +2,11 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-pinkmist: #eda4bd;
-  --color-secondary-rose: #c2095a;
+  --color-primary-pinkmist: #f7a1c4;
+  --color-secondary-rose: #d55672;
   --color-filler-pink: #ff6082;
 
-  --color-accent-yellow: #ffd166;
+  --color-accent-yellow: #fdf7fa; /* background filler */
   --color-icy-blue: #a9def9;
   --color-gummetal: #393e41;
 

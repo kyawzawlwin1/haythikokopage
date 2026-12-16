@@ -1,5 +1,5 @@
 import React from "react";
-import HeroBg from "../../../assets/pinkroom.png";
+import HeroBg from "../../../assets/background.png";
 import { Link } from "wouter";
 import Image1 from "../../../assets/Image1.png";
 import Image10 from "../../../assets/Image10.png";
@@ -10,7 +10,7 @@ const HeroSection = () => (
   <section className="min-h-screen bg-[#FAF7F2] w-full ">
     {/* Hero Background Image Section */}
     <section
-      className="flex w-full min-h-[70vh] bg-fit bg-right bg-no-repeat overflow-hidden  "
+      className="flex w-full min-h-[70vh] bg-cover bg-no-repeat overflow-hidden  "
       style={{ backgroundImage: `url(${HeroBg})` }}
     >
       <div className="flex items-center w-full p-4 sm:p-8  ">
@@ -59,7 +59,7 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Feature Collections Section */}
-    <section className="min-h-[340px] px-[30px] lg:px-[60px] py-15 lg:py-10 bg-accent-yellow/60 ">
+    <section className="min-h-[450px] px-[30px] lg:px-[60px] py-15 lg:py-10 bg-accent-yellow/60 ">
       <div className="flex gap-6 justify-center items-center mx-auto w-full">
         {/* inspired quote part */}
         <div className="flex flex-col items-start gap-3 w-full">
