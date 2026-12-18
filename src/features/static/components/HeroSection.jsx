@@ -59,101 +59,103 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Feature Collections Section */}
-    <section className="flex justify-center items-center min-h-[450px] px-[30px] lg:px-[60px] py-10 bg-accent-yellow/60">
-  <div className="flex flex-col xl:flex-row gap-6 mx-auto w-full items-stretch">
-    {/* inspired quote part */}
-    <div className="flex flex-col items-start justify-center gap-3 xl:w-64 shrink-0 lg:pl-10">
-      <h1 className="mb-1 text-xl sm:text-xl md:text-4xl text-gummetal font-serif font-bold text-left">
-        Inspired
-      </h1>
-      <h1 className="mb-1 text-xl sm:text-xl md:text-4xl text-gummetal font-serif font-bold text-left">
-        from
-      </h1>
-      <h1 className="mb-1 text-xl sm:text-xl md:text-4xl text-gummetal font-serif font-bold text-left">
-        reality
-      </h1>
-      <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
-        passionate
-      </p>
-      <Link href="/about">
-        <button className="font-sans bg-secondary-rose text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
-          Contact Me
-        </button>
-      </Link>
-    </div>
-
-    {/* Cards wrapper */}
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full flex-1 items-stretch">
-      {/* === Card 1 === */}
-      <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-        <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-          <img
-            src={Image1}
-            alt="Architecture Art 1"
-            className="w-full h-full object-cover block"
-          />
-        </div>
-        <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-          <p className="font-semibold text-gummetal text-base sm:text-lg">
-            New arts here
+    <section className="flex justify-center items-stretch min-h-[450px] px-[30px] lg:px-[60px] py-10 bg-accent-yellow/60">
+      <div className="flex flex-col lg:flex-row gap-6 mx-auto w-full ">
+        {/* inspired quote part */}
+        <div className="flex flex-col justify-center items-center sm:justify-center items-start  gap-3 xl:w-64 shrink-0 lg:pl-10">
+          <h1 className="mb-1 text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
+            Inspired
+          </h1>
+          <h1 className="mb-1 text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
+            from
+          </h1>
+          <h1 className="mb-1 text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
+            reality
+          </h1>
+          <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
+            passionate
           </p>
-          <p className="text-xs text-text-main mt-1">Creative Architecture</p>
+          <Link href="/about">
+            <button className="font-sans bg-secondary-rose text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
+              Contact Me
+            </button>
+          </Link>
+        </div>
+
+        {/* Cards wrapper */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full flex-1 items-stretch">
+          {/* === Card 1 === */}
+          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image1}
+                alt="Architecture Art 1"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
+              <p className="font-semibold text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">
+                Creative Architecture
+              </p>
+            </div>
+          </div>
+
+          {/* === Card 2 === */}
+          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image10}
+                alt="Architecture Art 2"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
+              <p className="font-semibold text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">Modern Concepts</p>
+            </div>
+          </div>
+
+          {/* === Card 3 === */}
+          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image8}
+                alt="Architecture Art 3"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
+              <p className="font-semibold text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
+            </div>
+          </div>
+
+          {/* === Card 4 === */}
+          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image15}
+                alt="Architecture Art 4"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
+              <p className="font-semibold text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
+            </div>
+          </div>
         </div>
       </div>
-
-      {/* === Card 2 === */}
-      <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-        <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-          <img
-            src={Image10}
-            alt="Architecture Art 2"
-            className="w-full h-full object-cover block"
-          />
-        </div>
-        <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-          <p className="font-semibold text-gummetal text-base sm:text-lg">
-            New arts here
-          </p>
-          <p className="text-xs text-text-main mt-1">Modern Concepts</p>
-        </div>
-      </div>
-
-      {/* === Card 3 === */}
-      <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-        <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-          <img
-            src={Image8}
-            alt="Architecture Art 3"
-            className="w-full h-full object-cover block"
-          />
-        </div>
-        <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-          <p className="font-semibold text-gummetal text-base sm:text-lg">
-            New arts here
-          </p>
-          <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
-        </div>
-      </div>
-
-      {/* === Card 4 === */}
-      <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-        <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-          <img
-            src={Image15}
-            alt="Architecture Art 4"
-            className="w-full h-full object-cover block"
-          />
-        </div>
-        <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-          <p className="font-semibold text-gummetal text-base sm:text-lg">
-            New arts here
-          </p>
-          <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
     {/* Icons & Inspired Section */}
     <section className="w-full mx-auto px-4 sm:px-[60px] pt-10 sm:py-3 pb-1  md:py-10 min-h-[300px] bg-primary-pinkmist font-poppins">
       {/* container */}
