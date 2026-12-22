@@ -85,7 +85,7 @@ const HeroSection = () => (
         {/* Cards wrapper */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full flex-1 items-stretch">
           {/* === Card 1 === */}
-          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+          <div className="flex flex-col w-full rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
             <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
               <img
                 src={Image1}
@@ -93,8 +93,8 @@ const HeroSection = () => (
                 className="w-full h-full object-cover block"
               />
             </div>
-            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
-              <p className="font-semibold text-gummetal text-base sm:text-lg">
+            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
+              <p className="font-semibold  text-gummetal text-base sm:text-lg">
                 New arts here
               </p>
               <p className="text-xs text-text-main mt-1">
@@ -104,7 +104,7 @@ const HeroSection = () => (
           </div>
 
           {/* === Card 2 === */}
-          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+          <div className="flex flex-col w-full rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
             <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
               <img
                 src={Image10}
@@ -112,7 +112,7 @@ const HeroSection = () => (
                 className="w-full h-full object-cover block"
               />
             </div>
-            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
+            <div className="p-4 pl-0 bg-accent-yellow/60  text-center sm:text-left">
               <p className="font-semibold text-gummetal text-base sm:text-lg">
                 New arts here
               </p>
@@ -121,7 +121,7 @@ const HeroSection = () => (
           </div>
 
           {/* === Card 3 === */}
-          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+          <div className="flex flex-col w-full  rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
             <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
               <img
                 src={Image8}
@@ -129,7 +129,7 @@ const HeroSection = () => (
                 className="w-full h-full object-cover block"
               />
             </div>
-            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
+            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
               <p className="font-semibold text-gummetal text-base sm:text-lg">
                 New arts here
               </p>
@@ -138,7 +138,7 @@ const HeroSection = () => (
           </div>
 
           {/* === Card 4 === */}
-          <div className="flex flex-col w-full bg-white rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+          <div className="flex flex-col w-full rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
             <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
               <img
                 src={Image15}
@@ -146,7 +146,7 @@ const HeroSection = () => (
                 className="w-full h-full object-cover block"
               />
             </div>
-            <div className="p-4 bg-primary-pinkmist text-center sm:text-left">
+            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
               <p className="font-semibold text-gummetal text-base sm:text-lg">
                 New arts here
               </p>
@@ -157,15 +157,15 @@ const HeroSection = () => (
       </div>
     </section>
     {/* Icons & Inspired Section */}
-    <section className="w-full mx-auto px-4 sm:px-[60px] pt-10 sm:py-3 pb-1  md:py-10 min-h-[300px] bg-primary-pinkmist font-poppins">
+    <section className="flex flex-col lg:flex-row items-stretch w-full mx-auto px-4 sm:px-[60px] pt-10 sm:py-3 pb-1  md:py-10 min-h-[300px] bg-primary-pinkmist font-poppins">
       {/* container */}
       <div className="flex flex-col lg:flex-row items-center justify-between gap-8 w-full">
         {/* Left Side Title */}
-
+        <div></div>
         {/* Right Side Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gummetal/30 w-full">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gummetal/30 items-start w-full">
           {/* container 1 */}
-          <div className="flex flex-col items-center text-center px-20 sm:px-3 py-8 sm:py-1">
+          <div className="flex flex-col items-center text-center px-20 sm:px-15 py-8 sm:py-[10px]">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Thoughtful design
             </h3>
@@ -176,7 +176,7 @@ const HeroSection = () => (
           </div>
 
           {/* container 2 */}
-          <div className="flex flex-col items-center  text-center px-20 sm:px-3 py-8 sm:py-1 ">
+          <div className="flex flex-col items-center  text-center px-20 sm:px-15 py-8 sm:py-[10px] ">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Smart Planning
             </h3>
@@ -186,7 +186,7 @@ const HeroSection = () => (
           </div>
 
           {/* container 3 */}
-          <div className="flex flex-col items-center  text-center  px-20 sm:px-3 py-8 sm:py-1 ">
+          <div className="flex flex-col items-center  text-center  px-20 sm:px-15 py-8 sm:py-[10px]">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Timeless Spaces
             </h3>
@@ -197,7 +197,7 @@ const HeroSection = () => (
           </div>
 
           {/* container 4 */}
-          <div className="flex flex-col items-center text-center  px-20 sm:px-3 py-8 sm:py-1">
+          <div className="flex flex-col items-center text-center  px-20 sm:px-15 py-8 sm:py-[10px]">
             <h3 className="text-base sm:text-lg font-bold mb-2 text-secondary-rose">
               Direct Partnership
             </h3>

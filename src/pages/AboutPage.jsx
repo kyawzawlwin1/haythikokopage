@@ -2,7 +2,7 @@ import React from "react";
 import haythikoko from "../assets/about.jpg";
 const AboutPage = () => {
   return (
-    <section className="min-h-screen px-6 py-12 bg-[#FFE2E2]">
+    <section className="min-h-screen px-6 py-12 bg-primary-pinkmist">
       <div className="max-w-6xl mx-auto flex flex-col gap-16">
         {/* 1. PHOTO & BIO FIRST (Top on mobile, side-by-side on desktop) */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-10">
