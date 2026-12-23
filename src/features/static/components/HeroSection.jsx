@@ -24,7 +24,105 @@ const HeroSection = () => (
         </p>
       </div>
     </section>
-    {/* #explanation */}
+    {/* Feature Collections Section */}
+    <section className="flex justify-center items-stretch min-h-[450px] px-[30px] lg:px-[60px] py-10 bg-accent-yellow/60">
+      <div className="flex flex-col lg:flex-row gap-6 mx-auto w-full ">
+        {/* inspired quote part */}
+        <div className="flex flex-col justify-center items-center sm:justify-center items-start  gap-3 xl:w-64 shrink-0 lg:pl-10">
+          <h1 className="text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
+            Inspired
+          </h1>
+          <h1 className=" text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
+            from
+          </h1>
+          <h1 className=" text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
+            reality
+          </h1>
+          <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
+            passionate
+          </p>
+          <Link href="/projects">
+            <button className="border-b-1 border-b-primary-pinkmist font-sans  text-secondary-rose font-bold text-base sm:text-lg px-6 sm:pl-0 py-3 sm:py-4 transition-all duration-300 hover:text-primary-pinkmist hover:scale-105 active:scale-95 cursor-pointer">
+              View all projects
+            </button>
+          </Link>
+        </div>
+
+        {/* Cards wrapper */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full flex-1 items-stretch">
+          {/* === Card 1 === */}
+          <div className="flex flex-col w-full  overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image1}
+                alt="Architecture Art 1"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
+              <p className="font-semibold  text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">
+                Creative Architecture
+              </p>
+            </div>
+          </div>
+
+          {/* === Card 2 === */}
+          <div className="flex flex-col w-full  overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image10}
+                alt="Architecture Art 2"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 pl-0 bg-accent-yellow/60  text-center sm:text-left">
+              <p className="font-semibold text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">Modern Concepts</p>
+            </div>
+          </div>
+
+          {/* === Card 3 === */}
+          <div className="flex flex-col w-full  overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image8}
+                alt="Architecture Art 3"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
+              <p className="font-semibold text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
+            </div>
+          </div>
+
+          {/* === Card 4 === */}
+          <div className="flex flex-col w-full  overflow-hidden transition-transform duration-300 hover:-translate-y-1">
+            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
+              <img
+                src={Image15}
+                alt="Architecture Art 4"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
+              <p className="font-semibold text-gummetal text-base sm:text-lg">
+                New arts here
+              </p>
+              <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    {/* #Welcome to section */}
     <section className="flex flex-col sm:flex-row justify-around items-center min-h-[300px] bg-primary-pinkmist px-[30px] sm:py-12 lg:px-[60px]  ">
       {/* container for logo  */}
       <div className="flex flex-col justify-center items-center lg:self-start  px-10 lg:px-1 ">
@@ -58,102 +156,16 @@ const HeroSection = () => (
         </div>
       </div>
     </section>
-    {/* Feature Collections Section */}
-    <section className="flex justify-center items-stretch min-h-[450px] px-[30px] lg:px-[60px] py-10 bg-accent-yellow/60">
-      <div className="flex flex-col lg:flex-row gap-6 mx-auto w-full ">
-        {/* inspired quote part */}
-        <div className="flex flex-col justify-center items-center sm:justify-center items-start  gap-3 xl:w-64 shrink-0 lg:pl-10">
-          <h1 className="mb-1 text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
-            Inspired
-          </h1>
-          <h1 className="mb-1 text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
-            from
-          </h1>
-          <h1 className="mb-1 text-xl sm:text-2xl md:text-4xl text-gummetal font-serif font-bold text-left">
-            reality
-          </h1>
-          <p className="text-xs sm:text-sm text-[#6F756B] uppercase tracking-wider">
-            passionate
-          </p>
-          <Link href="/about">
-            <button className="font-sans bg-secondary-rose text-stone-200 font-bold text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 transition-all duration-300 hover:bg-stone-900 hover:text-white hover:scale-105 active:scale-95 shadow-md rounded-lg cursor-pointer">
-              Contact Me
-            </button>
-          </Link>
-        </div>
-
-        {/* Cards wrapper */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full flex-1 items-stretch">
-          {/* === Card 1 === */}
-          <div className="flex flex-col w-full rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-              <img
-                src={Image1}
-                alt="Architecture Art 1"
-                className="w-full h-full object-cover block"
-              />
-            </div>
-            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
-              <p className="font-semibold  text-gummetal text-base sm:text-lg">
-                New arts here
-              </p>
-              <p className="text-xs text-text-main mt-1">
-                Creative Architecture
-              </p>
-            </div>
-          </div>
-
-          {/* === Card 2 === */}
-          <div className="flex flex-col w-full rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-              <img
-                src={Image10}
-                alt="Architecture Art 2"
-                className="w-full h-full object-cover block"
-              />
-            </div>
-            <div className="p-4 pl-0 bg-accent-yellow/60  text-center sm:text-left">
-              <p className="font-semibold text-gummetal text-base sm:text-lg">
-                New arts here
-              </p>
-              <p className="text-xs text-text-main mt-1">Modern Concepts</p>
-            </div>
-          </div>
-
-          {/* === Card 3 === */}
-          <div className="flex flex-col w-full  rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-              <img
-                src={Image8}
-                alt="Architecture Art 3"
-                className="w-full h-full object-cover block"
-              />
-            </div>
-            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
-              <p className="font-semibold text-gummetal text-base sm:text-lg">
-                New arts here
-              </p>
-              <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
-            </div>
-          </div>
-
-          {/* === Card 4 === */}
-          <div className="flex flex-col w-full rounded-sm overflow-hidden transition-transform duration-300 hover:-translate-y-1">
-            <div className="w-full h-56 flex-1 bg-gray-100 overflow-hidden">
-              <img
-                src={Image15}
-                alt="Architecture Art 4"
-                className="w-full h-full object-cover block"
-              />
-            </div>
-            <div className="p-4 pl-0 bg-accent-yellow/60 text-center sm:text-left">
-              <p className="font-semibold text-gummetal text-base sm:text-lg">
-                New arts here
-              </p>
-              <p className="text-xs text-text-main mt-1">Studio Portfolio</p>
-            </div>
-          </div>
-        </div>
+    {/* Experience Stats Section */}
+    <section className="px-4 py-6 sm:py-10 bg-accent-yellow/60">
+      <div className="flex flex-wrap gap-4 sm:gap-12 md:gap-20 justify-center items-center text-center text-[15px] sm:text-sm md:text-xl font-poppins text-[#6F756B]">
+        <p className="text-secondary-rose font-semibold">
+          10+ Completed Projects
+        </p>
+        <p className="text-secondary-rose font-semibold">
+          5 Years Experience 2026
+        </p>
+        <p className="text-secondary-rose font-semibold">Founded Studio</p>
       </div>
     </section>
     {/* Icons & Inspired Section */}
@@ -161,7 +173,20 @@ const HeroSection = () => (
       {/* container */}
       <div className="flex flex-col lg:flex-row items-center justify-between gap-8 w-full">
         {/* Left Side Title */}
-        <div></div>
+        <div className=" pl-10 lg:w-[280px] xl:w-[320px] shrink-0">
+          <p className="mb-3 text-xl sm:text-3xl text-secondary-rose">
+            MY PROCESS
+          </p>
+          <h1 className="mb-1 font-serif text-xl sm:text-4xl text-gummetal">
+            A Clear Process
+          </h1>
+          <h1 className="mb-1 font-serif  text-xl sm:text-4xl text-gummetal">
+            Exceptional
+          </h1>
+          <h1 className=" font-serif  text-xl sm:text-4xl text-gummetal">
+            Results.
+          </h1>
+        </div>
         {/* Right Side Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gummetal/30 items-start w-full">
           {/* container 1 */}
@@ -208,19 +233,22 @@ const HeroSection = () => (
         </div>
       </div>
     </section>
-    {/* Experience Stats Section */}
-    <section className="px-4 py-6 sm:py-10 bg-accent-yellow/60">
-      <div className="flex flex-wrap gap-4 sm:gap-12 md:gap-20 justify-center items-center text-center text-[15px] sm:text-sm md:text-xl font-poppins text-[#6F756B]">
-        <p className="text-secondary-rose font-semibold">
-          10+ Completed Projects
-        </p>
-        <p className="text-secondary-rose font-semibold">
-          5 Years Experience 2026
-        </p>
-        <p className="text-secondary-rose font-semibold">Founded Studio</p>
+    <section>
+      {/* wrapper */}
+      <div className="flex flex-col lg:flex-row text-gummetal">
+        {/* quotediv */}
+        <div>
+          Linea build Studio turned our vision into a home that feels both
+          extraordinary and effortlessly ours. The process was inspiring from
+          start to finish.
+        </div>
+        {/* anotherdiv */}
+        <div>
+          <h1>HAYKO</h1>
+          <p>Califonia</p>
+        </div>
       </div>
     </section>
-    {/* Paragraph & Contact Button Section */}
   </section>
 );
 
